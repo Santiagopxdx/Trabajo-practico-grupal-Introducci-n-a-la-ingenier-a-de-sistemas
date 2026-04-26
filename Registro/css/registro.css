@@ -1,0 +1,63 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: sans-serif;
+    background-image: url("../img/inteligencia-artificial.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    min-height: 100vh;
+    ;
+}
+
+h1 {
+    color:white;
+    text-align: right   ;
+    margin: 15px 15px;
+   
+}
+
+
+.form-register{
+    position: relative;
+    width: 95%;
+    max-width: 500px;
+    margin: 100px 0px 0px 900px;
+    background: white;
+    border-radius: 7px;
+}
+
+.form-titulo {
+    background: deepskyblue;
+    color: #fff;
+    padding: 20px;
+    text-align: center;
+    font-weight: 100;
+    font-size: 30px;
+    border-top-left-radius: 7px;
+    border-top-right-radius: 7px;
+    border-bottom: 5px solid crimson;
+}
+
+.contenedor-inputs {
+    padding: 10px 30px;
+    display: flex;
+    flex-wrap: wrap;
+
+}
+
+input {
+    margin-bottom: 15px;
+    padding: 15px;
+}
+
+.input-48{
+    width: 48%;
+}
+
+.input-100{
+    width: 100%;
+}

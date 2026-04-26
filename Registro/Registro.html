@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="css/registro.css">
+        <title>Registro</title>
+    </head>
+    
+    <body >
+        <h1>Formulario de Registro</h1>
+        <form action="registrar.php" method="post" class="form-register" onsubmit="return validar();">
+            <H2 class="form-titulo">CREAR UNA CUENTA</H2>
+            <div class="contenedor-inputs">
+                <input type="text" id="nombre" name="nombre" placeholder="Nombre" class="input-48">
+                <input type="text" id="apellidos" name="apellidos" placeholder="Apellidos" class="input-48">
+                <input type="email" id="correo" name="correo" placeholder="Correo" class="input-100">
+                <input type="password" id="clave" name="clave" placeholder="Contraseña"class="input-48">
+                <input type="submit" value="Registrar">
+                <p>¿Ya tienes una cuenta?<a href="Inicio/Inicio.html">Ingresa aquí</a></p>
+            </div>
+        </form>
+    </body>
+</html>
+<script src="js/registro.js"></script>

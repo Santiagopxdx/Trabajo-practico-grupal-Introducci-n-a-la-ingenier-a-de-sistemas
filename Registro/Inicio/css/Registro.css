@@ -1,0 +1,44 @@
+body, .default {
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	line-height: 1.6em;
+	font-size: 12px;
+	font-family: "Lucida Sans Unicode", "Lucida Grande", "Sans-Serif";
+}
+
+form {
+	background: white;
+	box-shadow: 10px 10px 20px #ddd;
+}
+
+
+#enfasis-columna {
+	margin: 45px;
+	width: 480px;
+	border-collapse: collapse;
+}
+
+#enfasis-columna caption {
+	font-size: 20px;
+	margin-bottom: 15px;
+}
+
+#enfasis-columna td {
+	padding: 10px 15px;
+	color: black;
+	border-top: 1px solid #e8edff;
+}
+
+
+#enfasis-columna .columna {
+	color: white;
+	background: steelblue;
+	border-right: 10px solid transparent;
+	border-left: 10px solid transparent;
+}
+
+#enfasis-columna tr:hover td {
+	color: #339;
+	background: #eff2ff;
+}
